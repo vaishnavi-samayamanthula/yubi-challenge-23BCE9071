@@ -1,0 +1,77 @@
+{
+  "_note": "Illustrative market data. Zero rates are semi-annually compounded; tenors in years from settlement.",
+  "valuation_date": "2026-12-04",
+  "curve": {
+    "compounding_frequency": 2,
+    "tenors": [
+      0.25,
+      0.5,
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      50
+    ],
+    "zero_rates": [
+      0.054,
+      0.055,
+      0.0565,
+      0.0585,
+      0.06,
+      0.062,
+      0.0635,
+      0.065,
+      0.067,
+      0.0685,
+      0.07,
+      0.071
+    ]
+  },
+  "quotes": [
+    {
+      "bond_id": "INCORP-895-2029",
+      "clean_price": 101.25
+    },
+    {
+      "bond_id": "INCORP-785-2030",
+      "ytm": 0.0812
+    },
+    {
+      "bond_id": "GOVSTYLE-710-2034",
+      "clean_price": 102.4
+    },
+    {
+      "bond_id": "USSTYLE-450-2031",
+      "ytm": 0.0665
+    },
+    {
+      "bond_id": "EURSTYLE-325-2033",
+      "clean_price": 83.4
+    },
+    {
+      "bond_id": "NBFC-950-Q-2028",
+      "ytm": 0.0975
+    },
+    {
+      "bond_id": "NCD-1025-M-2028",
+      "clean_price": 100.8
+    },
+    {
+      "bond_id": "STUB-820-2029",
+      "clean_price": 104.95
+    },
+    {
+      "bond_id": "ACT360-600-2027",
+      "clean_price": 99.95
+    },
+    {
+      "bond_id": "REJECT-MATURED",
+      "clean_price": 100.0
+    }
+  ]
+}

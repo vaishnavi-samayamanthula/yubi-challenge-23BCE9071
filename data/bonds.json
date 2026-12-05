@@ -1,0 +1,189 @@
+{
+  "_note": "Illustrative instruments with fictional identifiers. The IN calendar lists only fixed-date Indian holidays (Republic Day, Maharashtra Day, Independence Day, Gandhi Jayanti, Christmas); load the official RBI/NSE list in production.",
+  "calendars": {
+    "IN": {
+      "weekend": [
+        5,
+        6
+      ],
+      "holidays": [
+        "2026-01-26",
+        "2026-05-01",
+        "2026-08-15",
+        "2026-10-02",
+        "2026-12-25",
+        "2027-01-26",
+        "2027-05-01",
+        "2027-08-15",
+        "2027-10-02",
+        "2027-12-25",
+        "2028-01-26",
+        "2028-05-01",
+        "2028-08-15",
+        "2028-10-02",
+        "2028-12-25",
+        "2029-01-26",
+        "2029-05-01",
+        "2029-08-15",
+        "2029-10-02",
+        "2029-12-25",
+        "2030-01-26",
+        "2030-05-01",
+        "2030-08-15",
+        "2030-10-02",
+        "2030-12-25"
+      ]
+    }
+  },
+  "bonds": [
+    {
+      "bond_id": "INCORP-895-2029",
+      "issue_date": "2024-03-15",
+      "maturity_date": "2029-03-15",
+      "coupon_rate": 0.0895,
+      "frequency": 1,
+      "day_count": "ACT/ACT-SEBI",
+      "face_value": 100000,
+      "calendar": "IN",
+      "payment_convention": "following",
+      "maturity_convention": "preceding",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "INCORP-785-2030",
+      "issue_date": "2025-07-01",
+      "maturity_date": "2030-07-01",
+      "coupon_rate": 0.0785,
+      "frequency": 2,
+      "day_count": "ACT/ACT-SEBI",
+      "face_value": 100000,
+      "calendar": "IN",
+      "payment_convention": "following",
+      "maturity_convention": "preceding",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "GOVSTYLE-710-2034",
+      "issue_date": "2024-04-08",
+      "maturity_date": "2034-04-08",
+      "coupon_rate": 0.071,
+      "frequency": 2,
+      "day_count": "30/360",
+      "face_value": 100,
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "USSTYLE-450-2031",
+      "issue_date": "2021-08-31",
+      "maturity_date": "2031-08-31",
+      "coupon_rate": 0.045,
+      "frequency": 2,
+      "day_count": "30/360",
+      "eom": true,
+      "calendar": "weekends",
+      "payment_convention": "modified_following",
+      "maturity_convention": "modified_following",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "EURSTYLE-325-2033",
+      "issue_date": "2023-02-15",
+      "maturity_date": "2033-02-15",
+      "coupon_rate": 0.0325,
+      "frequency": 1,
+      "day_count": "ACT/ACT-ICMA",
+      "calendar": "weekends",
+      "settlement_days": 2
+    },
+    {
+      "bond_id": "ZERO-2031",
+      "issue_date": "2021-06-30",
+      "maturity_date": "2031-06-30",
+      "coupon_rate": 0.0,
+      "frequency": 0,
+      "day_count": "ACT/365F",
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "NBFC-950-Q-2028",
+      "issue_date": "2025-01-20",
+      "maturity_date": "2028-01-20",
+      "coupon_rate": 0.095,
+      "frequency": 4,
+      "day_count": "ACT/365F",
+      "face_value": 1000,
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "NCD-1025-M-2028",
+      "issue_date": "2025-09-30",
+      "maturity_date": "2028-09-30",
+      "coupon_rate": 0.1025,
+      "frequency": 12,
+      "day_count": "ACT/365F",
+      "eom": true,
+      "face_value": 1000,
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "LONG-695-2075",
+      "issue_date": "2025-06-15",
+      "maturity_date": "2075-06-15",
+      "coupon_rate": 0.0695,
+      "frequency": 2,
+      "day_count": "ACT/ACT-ICMA",
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "STUB-820-2029",
+      "issue_date": "2026-10-20",
+      "maturity_date": "2029-12-31",
+      "coupon_rate": 0.082,
+      "frequency": 2,
+      "day_count": "ACT/ACT-ISDA",
+      "eom": true,
+      "calendar": "IN",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "ACT360-600-2027",
+      "issue_date": "2024-12-10",
+      "maturity_date": "2027-12-10",
+      "coupon_rate": 0.06,
+      "frequency": 4,
+      "day_count": "ACT/360",
+      "calendar": "weekends",
+      "settlement_days": 1
+    },
+    {
+      "bond_id": "REJECT-MATURED",
+      "issue_date": "2021-11-30",
+      "maturity_date": "2026-11-30",
+      "coupon_rate": 0.07,
+      "frequency": 2,
+      "day_count": "30/360",
+      "calendar": "IN"
+    },
+    {
+      "bond_id": "REJECT-BAD-DATES",
+      "issue_date": "2030-01-01",
+      "maturity_date": "2029-01-01",
+      "coupon_rate": 0.07,
+      "frequency": 2,
+      "day_count": "30/360"
+    },
+    {
+      "bond_id": "REJECT-BAD-DAYCOUNT",
+      "issue_date": "2025-01-01",
+      "maturity_date": "2029-01-01",
+      "coupon_rate": 0.07,
+      "frequency": 2,
+      "day_count": "ACT/999"
+    }
+  ]
+}

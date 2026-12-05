@@ -1,0 +1,7 @@
+# Runtime
+numpy==2.4.6
+# Test-only (QuantLib is the independent oracle for parity tests)
+pytest==9.2.0
+pytest-cov==7.1.0
+hypothesis==6.170.28
+QuantLib==1.44
